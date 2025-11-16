@@ -1,0 +1,12 @@
+# Data files
+*.csv
+*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude files
+CLAUDE.md
+.claude/
